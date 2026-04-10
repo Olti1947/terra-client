@@ -3,6 +3,9 @@ import landingImage from '../assets/landing-image.png';
 import SearchEstate from '../components/SearchEstate.tsx';
 import EstateTypes from '../components/EstateTypes.tsx';
 import SelectedEstate from '../components/SelectedEstate.tsx';
+import RealEstateCard from '../components/RealEstateCard.tsx';
+import testImage from '../assets/testImage.png'
+import PopularEstate from '../components/PopularEstate.tsx';
 
 function LandingPage() {
   return (
@@ -28,6 +31,7 @@ function LandingPage() {
     </div>
     <EstateTypes />
     <SelectedEstate />
+   <PopularEstate />
     </>
   )
 }
